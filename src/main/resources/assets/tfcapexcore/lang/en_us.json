@@ -1,0 +1,22 @@
+{
+  "tagprefix.tfc_granite": "Granite %s Ore",
+  "tagprefix.tfc_diorite": "Diorite %s Ore",
+  "tagprefix.tfc_gabbro": "Gabbro %s Ore",
+  "tagprefix.tfc_shale": "Shale %s Ore",
+  "tagprefix.tfc_claystone": "Claystone %s Ore",
+  "tagprefix.tfc_limestone": "Limestone %s Ore",
+  "tagprefix.tfc_conglomerate": "Conglomerate %s Ore",
+  "tagprefix.tfc_dolomite": "Dolomite %s Ore",
+  "tagprefix.tfc_chert": "Chert %s Ore",
+  "tagprefix.tfc_chalk": "Chalk %s Ore",
+  "tagprefix.tfc_rhyolite": "Rhyolite %s Ore",
+  "tagprefix.tfc_basalt": "Basalt %s Ore",
+  "tagprefix.tfc_andesite": "Andesite %s Ore",
+  "tagprefix.tfc_dacite": "Dacite %s Ore",
+  "tagprefix.tfc_quartzite": "Quartzite %s Ore",
+  "tagprefix.tfc_slate": "Slate %s Ore",
+  "tagprefix.tfc_phyllite": "Phyllite %s Ore",
+  "tagprefix.tfc_schist": "Schist %s Ore",
+  "tagprefix.tfc_gneiss": "Gneiss %s Ore",
+  "tagprefix.tfc_marble": "Marble %s Ore"
+}
