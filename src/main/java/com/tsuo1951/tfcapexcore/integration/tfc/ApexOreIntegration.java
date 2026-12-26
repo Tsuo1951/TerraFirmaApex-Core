@@ -1,4 +1,4 @@
-package com.tsuo1951.tfcapexcore.integration.tfc;;
+package com.tsuo1951.tfcapexcore.integration.tfc;
 
 import com.gregtechceu.gtceu.api.data.chemical.material.ItemMaterialData;
 import com.gregtechceu.gtceu.api.data.tag.TagPrefix;
