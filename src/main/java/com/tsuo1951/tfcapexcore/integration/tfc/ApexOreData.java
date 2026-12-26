@@ -42,6 +42,7 @@ final class ApexOreData {
         try {
             data.worldgen(blocks);
             data.metallurgy();
+            ApexAnvilIntegration.append(root, items, data.files);
             return Map.copyOf(data.files);
         } catch (IOException ex) {
             throw new UncheckedIOException("Cannot read TFC 1.20.1 ore definitions under " + root, ex);
