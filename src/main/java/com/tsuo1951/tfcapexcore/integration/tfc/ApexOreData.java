@@ -120,7 +120,8 @@ final class ApexOreData {
         put("tfc", FEATURES + "in_biome/top_layer_modification", tag(CORE + ":gt_veins"));
 
         var ores = tag("minecraft:copper_ore", "minecraft:gold_ore", "minecraft:iron_ore");
-        blocks.stream().filter(id -> id.getNamespace().equals("gtceu") && id.getPath().endsWith("_ore"))
+        blocks.stream().filter(id -> id.getPath().endsWith("_ore") &&
+                        (id.getNamespace().equals("gtceu") || id.getPath().startsWith("tfc_")))
                 .map(ResourceLocation::toString).sorted().forEach(ores.getAsJsonArray("values")::add);
         put("tfc", "tags/blocks/prospectable", ores);
     }
@@ -166,6 +167,9 @@ final class ApexOreData {
         var small = read("recipes/heating/ore/small_" + template);
         for (String name : materials) {
             melt("gtceu:raw_" + name, normal, heat, RAW_MB);
+            for (ApexOreGrades.Grade grade : ApexOreGrades.Grade.values()) {
+                melt("gtceu:" + grade.id + "_raw_" + name, normal, heat, grade.millibuckets);
+            }
             melt("gtceu:tiny_" + name + "_dust", small, heat, TINY_MB);
             if (name.equals("copper") || name.equals("gold") || name.equals("iron")) {
                 melt("minecraft:raw_" + name, normal, heat, RAW_MB);
