@@ -18,8 +18,7 @@ public class TFAAddon implements IGTAddon {
     }
 
     @Override
-    public void initializeAddon() {
-    }
+    public void initializeAddon() {}
 
     @Override
     public String addonModId() {
@@ -27,14 +26,11 @@ public class TFAAddon implements IGTAddon {
     }
 
     @Override
-    public void registerTagPrefixes() {
-    }
+    public void registerTagPrefixes() {}
 
     @Override
-    public void addRecipes(Consumer<FinishedRecipe> provider) {
-    }
+    public void addRecipes(Consumer<FinishedRecipe> provider) {}
 
     @Override
-    public void registerElements() {
-    }
+    public void registerElements() {}
 }
