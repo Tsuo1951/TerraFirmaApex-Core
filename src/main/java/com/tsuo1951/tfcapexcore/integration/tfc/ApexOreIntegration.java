@@ -61,11 +61,14 @@ public final class ApexOreIntegration {
             for (ResourceLocation id : ForgeRegistries.BLOCKS.getKeys()) {
                 if (!id.getNamespace().equals("tfc")) continue;
                 if (!id.getPath().startsWith("rock/raw/") && !id.getPath().startsWith("rock/hardened/")) continue;
+                String rock = id.getPath().substring(id.getPath().lastIndexOf('/') + 1);
+                TagPrefix prefix = ApexOrePrefixes.BY_ROCK.get(rock);
+                if (prefix == null) continue;
                 Block block = ForgeRegistries.BLOCKS.getValue(id);
                 if (block == null) continue;
                 for (BlockState state : block.getStateDefinition().getPossibleStates()) {
                     // GT 7.5.3 compares exact states, independently of the layer predicate.
-                    ItemMaterialData.ORES_INVERSE.put(() -> state, TagPrefix.ore);
+                    ItemMaterialData.ORES_INVERSE.put(() -> state, prefix);
                     states++;
                 }
             }
