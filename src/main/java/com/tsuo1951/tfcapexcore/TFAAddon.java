@@ -1,5 +1,6 @@
 package com.tsuo1951.tfcapexcore;
 
+import com.tsuo1951.tfcapexcore.integration.tfc.ApexAnvilIntegration;
 import com.tsuo1951.tfcapexcore.integration.tfc.ApexOreGrades;
 import com.tsuo1951.tfcapexcore.integration.tfc.ApexOrePrefixes;
 
@@ -43,6 +44,7 @@ public class TFAAddon implements IGTAddon {
     @Override
     public void removeRecipes(Consumer<ResourceLocation> consumer) {
         ApexOreGrades.removeRecipes(consumer);
+        ApexAnvilIntegration.removeRecipes(consumer);
     }
 
     @Override
