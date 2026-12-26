@@ -1,4 +1,4 @@
-package com.tsuo1951.tfcapexcore.integration.tfc;;
+package com.tsuo1951.tfcapexcore.integration.tfc;
 
 import net.minecraft.resources.ResourceLocation;
 
