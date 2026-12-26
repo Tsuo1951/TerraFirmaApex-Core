@@ -153,6 +153,8 @@ dependencies {
     modImplementation("com.lowdragmc.ldlib:ldlib-forge-${minecraft_version}:${ldlib_version}") { transitive = false }
     modImplementation("com.tterrag.registrate:Registrate:${registrate_version}")
     modImplementation("dev.toma.configuration:configuration-forge-${minecraft_version}:${configuration_version}")
+	modImplementation("curse.maven:terrafirmacraft-302973:9510317")
+	modImplementation("curse.maven:patchouli-306770:7731017")
 
     // lombok
     compileOnly 'org.projectlombok:lombok:1.18.24'
