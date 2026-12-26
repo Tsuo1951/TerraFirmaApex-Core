@@ -1,5 +1,7 @@
 package com.tsuo1951.tfcapexcore;
 
+import com.tsuo1951.tfcapexcore.integration.tfc.ApexOrePrefixes;
+
 import com.gregtechceu.gtceu.api.addon.GTAddon;
 import com.gregtechceu.gtceu.api.addon.IGTAddon;
 import com.gregtechceu.gtceu.api.registry.registrate.GTRegistrate;
