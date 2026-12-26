@@ -24,6 +24,7 @@ jobs:
       - name: Build TerraFirmaApex-Core
         run: |
           chmod +x gradlew 
+          ./gradlew spotlessApply
           ./gradlew build
 
       - name: Upload mod JAR
