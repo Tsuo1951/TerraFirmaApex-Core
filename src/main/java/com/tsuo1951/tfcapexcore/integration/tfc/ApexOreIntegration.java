@@ -107,6 +107,7 @@ public final class ApexOreIntegration {
                 return false;
             var chunk = level.getChunk(context.origin().getX() >> 4, context.origin().getZ() >> 4);
             PLACERS.computeIfAbsent(server, key -> new OrePlacer()).placeOres(level, generator, chunk);
+            ApexOreGrades.apply(chunk, level.getSeed());
             return true;
         }
     }
