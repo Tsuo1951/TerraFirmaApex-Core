@@ -26,7 +26,9 @@ public class TFAAddon implements IGTAddon {
     }
 
     @Override
-    public void registerTagPrefixes() {}
+    public void registerTagPrefixes() {
+        ApexOrePrefixes.register();
+    }
 
     @Override
     public void addRecipes(Consumer<FinishedRecipe> provider) {}
