@@ -1,5 +1,7 @@
 package com.tsuo1951.tfcapexcore;
 
+import com.tsuo1951.tfcapexcore.common.data.materials.ApexMaterialsOverworldGen;
+
 import com.gregtechceu.gtceu.api.GTCEuAPI;
 import com.gregtechceu.gtceu.api.data.chemical.material.event.MaterialEvent;
 import com.gregtechceu.gtceu.api.data.chemical.material.event.MaterialRegistryEvent;
@@ -51,6 +53,7 @@ public class TerraFirmaApexCore {
     }
 
     private void addMaterials(MaterialEvent event) {
+        ApexMaterialsOverworldGen.register();
     }
 
     private void modifyMaterials(PostMaterialEvent event) {
